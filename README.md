@@ -1,6 +1,8 @@
 # equity_audit: a pretraining-free linguistic-equity audit
+This is the code for *Auditing Linguistic Equity in Maternal-Health AI from Low-Resource African Languages to the Global South*. It audits any parallel corpus stored as a **row-aligned sheet** (one row per item, one column per language). It runs on a single CPU core and uses no pretrained models.
 
-This is the code for *Translated, Yet Unheard: Auditing Linguistic Equity in Maternal-Health AI from Low-Resource African Languages to the Global South*. It audits any parallel corpus stored as a **row-aligned sheet** (one row per item, one column per language). It runs on a single CPU core and uses no pretrained models.
+<img width="305" height="269" alt="Screenshot 2026-12-02 at 23 10 07" src="https://github.com/user-attachments/assets/c358bcd4-08e2-476c-aaca-04cac8339e6c" />
+
 
 ## Quick start
 ```bash
